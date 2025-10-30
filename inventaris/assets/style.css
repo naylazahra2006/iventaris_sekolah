@@ -1,0 +1,110 @@
+/* Global Styles */
+body {
+    background: #f4f6f9;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h3 {
+    color: #343a40;
+    font-weight: 600;
+    border-bottom: 2px solid #dee2e6;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+
+/* Form Styling */
+form input,
+form select {
+    border-radius: 8px;
+    border: 1px solid #ced4da;
+    transition: all 0.3s ease;
+}
+
+form input:focus,
+form select:focus {
+    border-color: #80bdff;
+    box-shadow: 0 0 0 2px rgba(0, 123, 255, 0.25);
+}
+
+button {
+    border-radius: 8px !important;
+    font-weight: 500;
+}
+
+/* Table Styling */
+table {
+    background: #fff;
+    box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+table th {
+    background-color: #007bff;
+    color: white;
+    text-align: center;
+}
+
+table td {
+    vertical-align: middle;
+}
+
+/* Button Enhancements */
+.btn {
+    transition: all 0.2s ease-in-out;
+}
+
+.btn:hover {
+    opacity: 0.9;
+    transform: scale(1.02);
+}
+
+/* Login Card */
+.card {
+    border: none;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    border-radius: 12px;
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+/* Dashboard Alert */
+.alert-info {
+    background: linear-gradient(to right, #6fb1fc, #4364f7);
+    color: white;
+    font-weight: bold;
+    border: none;
+}
+
+/* Add & Action Buttons */
+.btn-success {
+    background: #28a745;
+    border: none;
+}
+
+.btn-warning {
+    background: #ffc107;
+    border: none;
+}
+
+.btn-danger {
+    background: #dc3545;
+    border: none;
+}
+
+.btn-primary {
+    background: #007bff;
+    border: none;
+}
+
+/* Responsive Table on Small Devices */
+@media (max-width: 768px) {
+    table {
+        font-size: 14px;
+    }
+    .container {
+        padding: 10px;
+    }
+}
